@@ -1,0 +1,17 @@
+{
+  "name": "Modern Steel Innovation",
+  "short": "Modern Steel",
+  "tagline": "Steel Staircase Manufacturers in Tamilnadu",
+  "siteUrl": "https://modernsteel.in",
+  "imageBase": "https://modernsteel.in/wp-content/uploads/",
+  "phones": ["+91 99655 62893", "+91 45243 72890"],
+  "whatsapp": "919965562893",
+  "email": "info@modernsteel.in",
+  "address": "74/4A, Jeeva Nagar 3rd Cross Street, Jeeva Nagar First Street Extension, Madurai, Tamil Nadu, India",
+  "geo": { "lat": 9.9252, "lng": 78.1198 },
+  "social": {
+    "facebook": "https://www.facebook.com/modernsteelinnovation/",
+    "instagram": "https://www.instagram.com/modernsteelinnovation/"
+  },
+  "locations": ["Madurai", "Dindigul", "Pudukkottai", "Thanjavur", "Trichy", "Virudhunagar", "Sengottai"]
+}

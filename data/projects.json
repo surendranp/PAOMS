@@ -1,0 +1,1449 @@
+{
+ "categories": {
+  "helical-stairs": {
+   "title": "Helical Stairs",
+   "group": "stairs",
+   "projects": [
+    "helical-stairs-balakumar",
+    "helical-stairs-bombay-sweet",
+    "helical-stairs-kasipandian",
+    "helical-stairs-magesh",
+    "helical-stairs-malini",
+    "helical-stairs-naga",
+    "helical-stairs-ravi",
+    "helical-stairs-rani",
+    "helical-stairs-sattur",
+    "helical-stairs-pudukkottai",
+    "helical-stairs-palvannan",
+    "helical-stairs-sengottai"
+   ]
+  },
+  "spiral-stairs": {
+   "title": "Spiral Stairs",
+   "group": "stairs",
+   "projects": [
+    "spiral-stairs-arun",
+    "spiral-stairs-devi",
+    "spiral-stairs-ganashekar",
+    "spiral-stairs-madurai",
+    "spiral-stairs-dindigul",
+    "spiral-stairs-thanjavur",
+    "spiral-stairs-madurai2",
+    "spiral-stairs-dindigul2",
+    "spiral-stairs-madurai3",
+    "spiral-stairs-madurai4",
+    "spiral-stairs-trichy",
+    "spiral-stairs-thanjavur2",
+    "spiral-stairs-madurai5"
+   ]
+  },
+  "straight-stairs": {
+   "title": "Straight Stairs",
+   "group": "stairs",
+   "projects": [
+    "straight-stairs-jenarthanan",
+    "straight-stairs-kurunji",
+    "straight-stairs-muthukumar",
+    "straight-stairs-senthilmurugan",
+    "straight-stairs-sriram1",
+    "straight-stairs-sriram2",
+    "straight-stairs-usharani",
+    "straight-stairs-bodi",
+    "straight-stairs-pallapatti",
+    "straight-stairs-thanjavur",
+    "straight-stairs-madurai",
+    "straight-stairs-thanjavur2",
+    "straight-stairs-thanjavur3",
+    "straight-stairs-dindigul"
+   ]
+  },
+  "unique-stairs": {
+   "title": "Unique Stairs",
+   "group": "stairs",
+   "projects": [
+    "unique-stairs-alagappa",
+    "unique-stairs-apprajitha",
+    "unique-stairs-saravanan",
+    "unique-stairs-deepam",
+    "unique-stairs-saravanan2"
+   ]
+  },
+  "ss-glass-stairs": {
+   "title": "SS Glass Stairs",
+   "group": "stairs",
+   "projects": [
+    "ss-glass-stairs-jaisingh",
+    "ss-glass-stairs-nalli",
+    "ss-glass-stairs-standard",
+    "ss-glass-stairs-madurai",
+    "ss-glass-stairs-virudhunagar"
+   ]
+  },
+  "steel-structure": {
+   "title": "Steel Structure",
+   "group": "facade",
+   "projects": [
+    "steel-structure-anna-nagar",
+    "steel-structure-kerala",
+    "steel-structure-nasar",
+    "steel-structure-pallapatti",
+    "steel-structure-gobichettipalayam",
+    "steel-structure-kerala2",
+    "steel-structure-thanjavur",
+    "steel-structure-thanjavur2",
+    "steel-structure-dindigul",
+    "steel-structure-kvm",
+    "steel-structure-ravi",
+    "steel-structure-kerala3",
+    "steel-structure-theni",
+    "steel-structure-madurai",
+    "steel-structure-pallapatti2",
+    "steel-structure-madurai2",
+    "steel-structure-sirumalai",
+    "steel-structure-sivakasi",
+    "steel-structure-kodaikanal"
+   ]
+  },
+  "sky-light": {
+   "title": "Sky Light",
+   "group": "facade",
+   "projects": [
+    "sky-light-madurai",
+    "sky-light-virudhunagar",
+    "sky-light-madurai2",
+    "sky-light-madurai3",
+    "sky-light-pudukkottai",
+    "sky-light-pudukkottai2",
+    "sky-light-madurai4",
+    "sky-light-ramnad",
+    "sky-light-tirunelveli",
+    "sky-light-madurai5",
+    "sky-light-karaikudi"
+   ]
+  },
+  "tipwood": {
+   "title": "Tipwood",
+   "group": "facade",
+   "projects": [
+    "tipwood-dindigul",
+    "tipwood-thanjavur2",
+    "tipwood-madurai",
+    "tipwood-kerala",
+    "tipwood-pallapatti",
+    "tipwood-thanjavur",
+    "tipwood-madurai2",
+    "tipwood-pudukkottai",
+    "tipwood-tiruppur"
+   ]
+  },
+  "metal": {
+   "title": "Metal",
+   "group": "facade",
+   "projects": [
+    "metal-apprajitha",
+    "metal-b3hometheatre",
+    "metal-dindigul",
+    "metal-perambalur",
+    "metal-bawaapharmacy",
+    "metal-dindigul1",
+    "metal-madurai",
+    "metal-trichy"
+   ]
+  },
+  "hpl": {
+   "title": "HPL",
+   "group": "facade",
+   "projects": [
+    "hpl-balaguru",
+    "hpl-kulanthaivel",
+    "hpl-mahathma-school",
+    "hpl-madurai",
+    "hpl-trichy",
+    "hpl-aranthangi"
+   ]
+  },
+  "canopy": {
+   "title": "Canopy",
+   "group": "glass",
+   "projects": [
+    "canopy-apprajitha",
+    "canopy-jaisingh",
+    "canopy-kvm",
+    "canopy-chennai",
+    "canopy-pkn",
+    "canopy-ravi",
+    "canopy-thanjavur",
+    "canopy-madurai"
+   ]
+  },
+  "balcony": {
+   "title": "Balcony",
+   "group": "glass",
+   "projects": [
+    "balcony-inner-balcony",
+    "balcony-outer-balcony",
+    "balcony-dinesh",
+    "balcony-kamaraj",
+    "balcony-trichy",
+    "balcony-pudukkottai"
+   ]
+  },
+  "elevation": {
+   "title": "Elevation",
+   "group": "glass",
+   "projects": [
+    "elevation-apprajitha",
+    "elevation-naga",
+    "elevation-dindigul",
+    "elevation-madurai"
+   ]
+  },
+  "handrail": {
+   "title": "Handrail",
+   "group": "glass",
+   "projects": [
+    "handrail-handrail"
+   ]
+  },
+  "shower-cubicle": {
+   "title": "Shower Cubicle",
+   "group": "glass",
+   "projects": [
+    "shower-cubicle-shower-cubicle"
+   ]
+  }
+ },
+ "projects": {
+  "helical-stairs-balakumar": {
+   "slug": "helical-stairs-balakumar",
+   "category": "helical-stairs",
+   "city": "Coimbatore",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/balakumar-main-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/balakumar.jpg"
+   ]
+  },
+  "helical-stairs-bombay-sweet": {
+   "slug": "helical-stairs-bombay-sweet",
+   "category": "helical-stairs",
+   "city": "Thanjavur",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/bombay-main-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/bombay-sweet-1.jpg"
+   ]
+  },
+  "helical-stairs-kasipandian": {
+   "slug": "helical-stairs-kasipandian",
+   "category": "helical-stairs",
+   "city": "Dindigul",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/kasi-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/kasipandiyan.jpg"
+   ]
+  },
+  "helical-stairs-magesh": {
+   "slug": "helical-stairs-magesh",
+   "category": "helical-stairs",
+   "city": "Theni",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/magesh-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/magesh.jpg"
+   ]
+  },
+  "helical-stairs-malini": {
+   "slug": "helical-stairs-malini",
+   "category": "helical-stairs",
+   "city": "Madurai",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/malini-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/malini.jpg"
+   ]
+  },
+  "helical-stairs-naga": {
+   "slug": "helical-stairs-naga",
+   "category": "helical-stairs",
+   "city": "Dindigul",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/naga-main-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/naga.jpg"
+   ]
+  },
+  "helical-stairs-ravi": {
+   "slug": "helical-stairs-ravi",
+   "category": "helical-stairs",
+   "city": "Tiruppur",
+   "n": 7,
+   "thumb": "wp-content/uploads/2023/09/ravi-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/ravi.jpg"
+   ]
+  },
+  "helical-stairs-rani": {
+   "slug": "helical-stairs-rani",
+   "category": "helical-stairs",
+   "city": "Madurai",
+   "n": 8,
+   "thumb": "wp-content/uploads/2023/09/rani_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/ranipaint.jpg"
+   ]
+  },
+  "helical-stairs-sattur": {
+   "slug": "helical-stairs-sattur",
+   "category": "helical-stairs",
+   "city": "Sattur",
+   "n": 9,
+   "thumb": "wp-content/uploads/2023/09/sattur_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/sattur.jpg"
+   ]
+  },
+  "helical-stairs-pudukkottai": {
+   "slug": "helical-stairs-pudukkottai",
+   "category": "helical-stairs",
+   "city": "Pudukkottai",
+   "n": 10,
+   "thumb": "wp-content/uploads/2023/09/pudukottai-stairs-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/pudukottai-statirs-collage.jpg"
+   ]
+  },
+  "helical-stairs-palvannan": {
+   "slug": "helical-stairs-palvannan",
+   "category": "helical-stairs",
+   "city": "Manapparai",
+   "n": 11,
+   "thumb": "wp-content/uploads/2023/09/palvannan-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/paalvannan1.jpg"
+   ]
+  },
+  "helical-stairs-sengottai": {
+   "slug": "helical-stairs-sengottai",
+   "category": "helical-stairs",
+   "city": "Sengottai",
+   "n": 12,
+   "thumb": "wp-content/uploads/2023/09/sengottai-stairs-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/sengottai-stairs-collage.jpg"
+   ]
+  },
+  "spiral-stairs-arun": {
+   "slug": "spiral-stairs-arun",
+   "category": "spiral-stairs",
+   "city": "Dindigul",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/arun-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/arun.jpg"
+   ]
+  },
+  "spiral-stairs-devi": {
+   "slug": "spiral-stairs-devi",
+   "category": "spiral-stairs",
+   "city": "Madurai",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/devi-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/deviji.jpg"
+   ]
+  },
+  "spiral-stairs-ganashekar": {
+   "slug": "spiral-stairs-ganashekar",
+   "category": "spiral-stairs",
+   "city": "Virudhunagar",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/ga-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/ganesh.jpg"
+   ]
+  },
+  "spiral-stairs-madurai": {
+   "slug": "spiral-stairs-madurai",
+   "category": "spiral-stairs",
+   "city": "Madurai",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/scl-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/scl.jpg"
+   ]
+  },
+  "spiral-stairs-dindigul": {
+   "slug": "spiral-stairs-dindigul",
+   "category": "spiral-stairs",
+   "city": "Dindigul",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/dindugul_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/dindugul_spiral.jpg"
+   ]
+  },
+  "spiral-stairs-thanjavur": {
+   "slug": "spiral-stairs-thanjavur",
+   "category": "spiral-stairs",
+   "city": "Thanjavur",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/thanjavur-stairs-main1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/thanjavur-stairs-collage1.jpg"
+   ]
+  },
+  "spiral-stairs-madurai2": {
+   "slug": "spiral-stairs-madurai2",
+   "category": "spiral-stairs",
+   "city": "Madurai",
+   "n": 7,
+   "thumb": "wp-content/uploads/2023/09/madurai-stairs-main1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/madurai-stairs-collage1.jpg"
+   ]
+  },
+  "spiral-stairs-dindigul2": {
+   "slug": "spiral-stairs-dindigul2",
+   "category": "spiral-stairs",
+   "city": "Dindigul",
+   "n": 8,
+   "thumb": "wp-content/uploads/2023/09/dindigul-stairs-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/dindigul-stairs-collage.jpg"
+   ]
+  },
+  "spiral-stairs-madurai3": {
+   "slug": "spiral-stairs-madurai3",
+   "category": "spiral-stairs",
+   "city": "Madurai",
+   "n": 9,
+   "thumb": "wp-content/uploads/2023/09/madurai-stairs-main2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/madurai-stairs-collage2.jpg"
+   ]
+  },
+  "spiral-stairs-madurai4": {
+   "slug": "spiral-stairs-madurai4",
+   "category": "spiral-stairs",
+   "city": "Madurai",
+   "n": 10,
+   "thumb": "wp-content/uploads/2023/09/madurai-stairs-main3.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/madurai-stairs-collage3.jpg"
+   ]
+  },
+  "spiral-stairs-trichy": {
+   "slug": "spiral-stairs-trichy",
+   "category": "spiral-stairs",
+   "city": "Trichy",
+   "n": 11,
+   "thumb": "wp-content/uploads/2023/09/trichy-stairs-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/trichy-stairs-collage.jpg"
+   ]
+  },
+  "spiral-stairs-thanjavur2": {
+   "slug": "spiral-stairs-thanjavur2",
+   "category": "spiral-stairs",
+   "city": "Thanjavur",
+   "n": 12,
+   "thumb": "wp-content/uploads/2023/09/thanjavur-stairs-main2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/thanjavur-stairs-collage2.jpg"
+   ]
+  },
+  "spiral-stairs-madurai5": {
+   "slug": "spiral-stairs-madurai5",
+   "category": "spiral-stairs",
+   "city": "Madurai",
+   "n": 13,
+   "thumb": "wp-content/uploads/2023/09/madurai-stairs-main4.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/madurai-stairs-collage4.jpg"
+   ]
+  },
+  "straight-stairs-jenarthanan": {
+   "slug": "straight-stairs-jenarthanan",
+   "category": "straight-stairs",
+   "city": "Madurai",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/dr-ja-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/dr-jenarthanan.jpg"
+   ]
+  },
+  "straight-stairs-kurunji": {
+   "slug": "straight-stairs-kurunji",
+   "category": "straight-stairs",
+   "city": "Madurai",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/kurunji-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/kurunji.jpg"
+   ]
+  },
+  "straight-stairs-muthukumar": {
+   "slug": "straight-stairs-muthukumar",
+   "category": "straight-stairs",
+   "city": "Madurai",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/muthu-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/muthumark.jpg"
+   ]
+  },
+  "straight-stairs-senthilmurugan": {
+   "slug": "straight-stairs-senthilmurugan",
+   "category": "straight-stairs",
+   "city": "Dindigul",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/senthi-mian.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/senthilmurugan.jpg"
+   ]
+  },
+  "straight-stairs-sriram1": {
+   "slug": "straight-stairs-sriram1",
+   "category": "straight-stairs",
+   "city": "Dindigul",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/sri-1-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/sriram-1.jpg"
+   ]
+  },
+  "straight-stairs-sriram2": {
+   "slug": "straight-stairs-sriram2",
+   "category": "straight-stairs",
+   "city": "Dindigul",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/sri-2-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/sriram-2.jpg"
+   ]
+  },
+  "straight-stairs-usharani": {
+   "slug": "straight-stairs-usharani",
+   "category": "straight-stairs",
+   "city": "Madurai",
+   "n": 7,
+   "thumb": "wp-content/uploads/2023/09/usha-mian.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/usharani.jpg"
+   ]
+  },
+  "straight-stairs-bodi": {
+   "slug": "straight-stairs-bodi",
+   "category": "straight-stairs",
+   "city": "Bodi",
+   "n": 8,
+   "thumb": "wp-content/uploads/2023/09/MAIN.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/bodi.jpg"
+   ]
+  },
+  "straight-stairs-pallapatti": {
+   "slug": "straight-stairs-pallapatti",
+   "category": "straight-stairs",
+   "city": "Pallapatti",
+   "n": 9,
+   "thumb": "wp-content/uploads/2023/09/pallapatti-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/pallapatti.jpg"
+   ]
+  },
+  "straight-stairs-thanjavur": {
+   "slug": "straight-stairs-thanjavur",
+   "category": "straight-stairs",
+   "city": "Thanjavur",
+   "n": 10,
+   "thumb": "wp-content/uploads/2023/09/straight-stairs-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/straight-stairs.jpg"
+   ]
+  },
+  "straight-stairs-madurai": {
+   "slug": "straight-stairs-madurai",
+   "category": "straight-stairs",
+   "city": "Madurai",
+   "n": 11,
+   "thumb": "wp-content/uploads/2023/09/mdu-stairs-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/mdu-stairs-collage.jpg"
+   ]
+  },
+  "straight-stairs-thanjavur2": {
+   "slug": "straight-stairs-thanjavur2",
+   "category": "straight-stairs",
+   "city": "Thanjavur",
+   "n": 12,
+   "thumb": "wp-content/uploads/2023/09/thanjavurr-stairs-main1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/thanjavur-Straight-stairs-collage1.jpg"
+   ]
+  },
+  "straight-stairs-thanjavur3": {
+   "slug": "straight-stairs-thanjavur3",
+   "category": "straight-stairs",
+   "city": "Thanjavur",
+   "n": 13,
+   "thumb": "wp-content/uploads/2023/09/thanjavurr-stairs-main2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/thanjavurr-stairs-collage2.jpg"
+   ]
+  },
+  "straight-stairs-dindigul": {
+   "slug": "straight-stairs-dindigul",
+   "category": "straight-stairs",
+   "city": "Dindigul",
+   "n": 14,
+   "thumb": "wp-content/uploads/2023/09/dindigull-stairs-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/dindigull-stairs-collage.jpg"
+   ]
+  },
+  "unique-stairs-alagappa": {
+   "slug": "unique-stairs-alagappa",
+   "category": "unique-stairs",
+   "city": "Madurai",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/alalgappa-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/alagappa.jpg"
+   ]
+  },
+  "unique-stairs-apprajitha": {
+   "slug": "unique-stairs-apprajitha",
+   "category": "unique-stairs",
+   "city": "Madurai",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/apparajith-mian.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/apparajith.jpg"
+   ]
+  },
+  "unique-stairs-saravanan": {
+   "slug": "unique-stairs-saravanan",
+   "category": "unique-stairs",
+   "city": "Madurai",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/selva-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/selva.jpg"
+   ]
+  },
+  "unique-stairs-deepam": {
+   "slug": "unique-stairs-deepam",
+   "category": "unique-stairs",
+   "city": "Madurai",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/deepam-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/deepam.jpg"
+   ]
+  },
+  "unique-stairs-saravanan2": {
+   "slug": "unique-stairs-saravanan2",
+   "category": "unique-stairs",
+   "city": "Dindigul",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/saravanan-mian.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/saravanan-.jpg"
+   ]
+  },
+  "ss-glass-stairs-jaisingh": {
+   "slug": "ss-glass-stairs-jaisingh",
+   "category": "ss-glass-stairs",
+   "city": "Virudhunagar",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/jai-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/jai.jpg"
+   ]
+  },
+  "ss-glass-stairs-nalli": {
+   "slug": "ss-glass-stairs-nalli",
+   "category": "ss-glass-stairs",
+   "city": "Madurai",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/nalli-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/nalli-main.jpg"
+   ]
+  },
+  "ss-glass-stairs-standard": {
+   "slug": "ss-glass-stairs-standard",
+   "category": "ss-glass-stairs",
+   "city": "Sivakasi",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/sta-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/stadrad.jpg"
+   ]
+  },
+  "ss-glass-stairs-madurai": {
+   "slug": "ss-glass-stairs-madurai",
+   "category": "ss-glass-stairs",
+   "city": "Madurai",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/tamil-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/tamilnadu.jpg"
+   ]
+  },
+  "ss-glass-stairs-virudhunagar": {
+   "slug": "ss-glass-stairs-virudhunagar",
+   "category": "ss-glass-stairs",
+   "city": "Virudhunagar",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/virudhunagar-stairs-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/virudhunagar-stairs-collage.jpg"
+   ]
+  },
+  "steel-structure-anna-nagar": {
+   "slug": "steel-structure-anna-nagar",
+   "category": "steel-structure",
+   "city": "Anna Nagar",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/annanagar_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/annanagar.jpg"
+   ]
+  },
+  "steel-structure-kerala": {
+   "slug": "steel-structure-kerala",
+   "category": "steel-structure",
+   "city": "Kerala",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/Kerala-Steel-Frt-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Kerala-Steel-Collage-1.jpg"
+   ]
+  },
+  "steel-structure-nasar": {
+   "slug": "steel-structure-nasar",
+   "category": "steel-structure",
+   "city": "Pudukkottai",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/pudhukottai_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/pudhukottai-3.jpg"
+   ]
+  },
+  "steel-structure-pallapatti": {
+   "slug": "steel-structure-pallapatti",
+   "category": "steel-structure",
+   "city": "Pallapatti",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/pallapati_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/pallapati.jpg"
+   ]
+  },
+  "steel-structure-gobichettipalayam": {
+   "slug": "steel-structure-gobichettipalayam",
+   "category": "steel-structure",
+   "city": "Gobichettipalayam",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/gopichettipalayam_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/gopichettipalayam.jpg"
+   ]
+  },
+  "steel-structure-kerala2": {
+   "slug": "steel-structure-kerala2",
+   "category": "steel-structure",
+   "city": "Kerala",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/Kerala-Steel-Frt-2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Kerala-Steel-Collage-2.jpg"
+   ]
+  },
+  "steel-structure-thanjavur": {
+   "slug": "steel-structure-thanjavur",
+   "category": "steel-structure",
+   "city": "Thanjavur",
+   "n": 7,
+   "thumb": "wp-content/uploads/2023/09/SteelStructure-Thanjavur.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/SteelStructure-Thanjavur-Collage.jpg"
+   ]
+  },
+  "steel-structure-thanjavur2": {
+   "slug": "steel-structure-thanjavur2",
+   "category": "steel-structure",
+   "city": "Thanjavur",
+   "n": 8,
+   "thumb": "wp-content/uploads/2023/09/Steel-Thanjore-Main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Steel-Thanjore-Collage.jpg"
+   ]
+  },
+  "steel-structure-dindigul": {
+   "slug": "steel-structure-dindigul",
+   "category": "steel-structure",
+   "city": "Dindigul",
+   "n": 9,
+   "thumb": "wp-content/uploads/2023/09/Steel-Dgl-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Steel-Dgl-Collage.jpg"
+   ]
+  },
+  "steel-structure-kvm": {
+   "slug": "steel-structure-kvm",
+   "category": "steel-structure",
+   "city": "Trichy",
+   "n": 10,
+   "thumb": "wp-content/uploads/2023/09/kvm_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/jaisingh-1.jpg"
+   ]
+  },
+  "steel-structure-ravi": {
+   "slug": "steel-structure-ravi",
+   "category": "steel-structure",
+   "city": "Tiruppur",
+   "n": 11,
+   "thumb": "wp-content/uploads/2023/09/Steel-Tri-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Tiruppur-Collage.jpg"
+   ]
+  },
+  "steel-structure-kerala3": {
+   "slug": "steel-structure-kerala3",
+   "category": "steel-structure",
+   "city": "Kerala",
+   "n": 12,
+   "thumb": "wp-content/uploads/2023/09/Kerala-Steel-Frt-3.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Kerala-Steel-Collage-3.jpg"
+   ]
+  },
+  "steel-structure-theni": {
+   "slug": "steel-structure-theni",
+   "category": "steel-structure",
+   "city": "Theni",
+   "n": 13,
+   "thumb": "wp-content/uploads/2023/09/Steel-Theni-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Steel-Theni-Colage.jpg"
+   ]
+  },
+  "steel-structure-madurai": {
+   "slug": "steel-structure-madurai",
+   "category": "steel-structure",
+   "city": "Madurai",
+   "n": 14,
+   "thumb": "wp-content/uploads/2023/09/Mdu-Steel-Frt.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Mdu-Steel-Collage.jpg"
+   ]
+  },
+  "steel-structure-pallapatti2": {
+   "slug": "steel-structure-pallapatti2",
+   "category": "steel-structure",
+   "city": "Pallapatti",
+   "n": 15,
+   "thumb": "wp-content/uploads/2023/09/Steel-Pala-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Steel-Pala-Collage.jpg"
+   ]
+  },
+  "steel-structure-madurai2": {
+   "slug": "steel-structure-madurai2",
+   "category": "steel-structure",
+   "city": "Madurai",
+   "n": 16,
+   "thumb": "wp-content/uploads/2023/09/Steel-Mdu-Front-2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Steel-Mdu-Collage-2.jpg"
+   ]
+  },
+  "steel-structure-sirumalai": {
+   "slug": "steel-structure-sirumalai",
+   "category": "steel-structure",
+   "city": "Sirumalai",
+   "n": 17,
+   "thumb": "wp-content/uploads/2023/09/Steel-Siru-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Steel-Siru-Collage.jpg"
+   ]
+  },
+  "steel-structure-sivakasi": {
+   "slug": "steel-structure-sivakasi",
+   "category": "steel-structure",
+   "city": "Sivakasi",
+   "n": 18,
+   "thumb": "wp-content/uploads/2023/09/Steel-Siva-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Steel-Siva-Collage.jpg"
+   ]
+  },
+  "steel-structure-kodaikanal": {
+   "slug": "steel-structure-kodaikanal",
+   "category": "steel-structure",
+   "city": "Kodaikanal",
+   "n": 19,
+   "thumb": "wp-content/uploads/2023/09/Steel-Kodai-Collage.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Steel-Kodai-Collage.jpg"
+   ]
+  },
+  "sky-light-madurai": {
+   "slug": "sky-light-madurai",
+   "category": "sky-light",
+   "city": "Madurai",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/Facade-Mdu-Frt-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Mdu-Collage-1.jpg"
+   ]
+  },
+  "sky-light-virudhunagar": {
+   "slug": "sky-light-virudhunagar",
+   "category": "sky-light",
+   "city": "Virudhunagar",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/Facade-Viruthunagar-Frt.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Viruthunagar-Collage.jpg"
+   ]
+  },
+  "sky-light-madurai2": {
+   "slug": "sky-light-madurai2",
+   "category": "sky-light",
+   "city": "Madurai",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/Facade-Mdu-Frt-2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Mdu-Collage-2.jpg"
+   ]
+  },
+  "sky-light-madurai3": {
+   "slug": "sky-light-madurai3",
+   "category": "sky-light",
+   "city": "Madurai",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/Facade-Mdu-Frt-3.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Mdu-Collage-3.jpg"
+   ]
+  },
+  "sky-light-pudukkottai": {
+   "slug": "sky-light-pudukkottai",
+   "category": "sky-light",
+   "city": "Pudukkottai",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/Facade-Pudhukkottai-Frt-2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Pudhukkottai-Collage-2.jpg"
+   ]
+  },
+  "sky-light-pudukkottai2": {
+   "slug": "sky-light-pudukkottai2",
+   "category": "sky-light",
+   "city": "Pudukkottai",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/Facade-Pudhukkottai-Frt-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Pudhukkottai-Collage-1.jpg"
+   ]
+  },
+  "sky-light-madurai4": {
+   "slug": "sky-light-madurai4",
+   "category": "sky-light",
+   "city": "Madurai",
+   "n": 7,
+   "thumb": "wp-content/uploads/2023/09/Facade-Mdu-Frt-4.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Mdu-Collage-4.jpg"
+   ]
+  },
+  "sky-light-ramnad": {
+   "slug": "sky-light-ramnad",
+   "category": "sky-light",
+   "city": "Ramnad",
+   "n": 8,
+   "thumb": "wp-content/uploads/2023/09/Facade-Ramnad-Frt.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Ramnad-Collage.jpg"
+   ]
+  },
+  "sky-light-tirunelveli": {
+   "slug": "sky-light-tirunelveli",
+   "category": "sky-light",
+   "city": "Tirunelveli",
+   "n": 9,
+   "thumb": "wp-content/uploads/2023/09/Facade-Tirunelveli-Frt.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Tirunelveli-Collage.jpg"
+   ]
+  },
+  "sky-light-madurai5": {
+   "slug": "sky-light-madurai5",
+   "category": "sky-light",
+   "city": "Madurai",
+   "n": 10,
+   "thumb": "wp-content/uploads/2023/09/Facade-Mdu-Frt-5.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Mdu-Collage-5.jpg"
+   ]
+  },
+  "sky-light-karaikudi": {
+   "slug": "sky-light-karaikudi",
+   "category": "sky-light",
+   "city": "Karaikudi",
+   "n": 11,
+   "thumb": "wp-content/uploads/2023/09/Facade-Karai-Frt-.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Facade-Karai-Collage.jpg"
+   ]
+  },
+  "tipwood-dindigul": {
+   "slug": "tipwood-dindigul",
+   "category": "tipwood",
+   "city": "Dindigul",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/Wood-Dgl-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Dgl-Collage.jpg"
+   ]
+  },
+  "tipwood-thanjavur2": {
+   "slug": "tipwood-thanjavur2",
+   "category": "tipwood",
+   "city": "Thanjavur",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/Wood-Thanj-Front-2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Thanj-Collage-2.jpg"
+   ]
+  },
+  "tipwood-madurai": {
+   "slug": "tipwood-madurai",
+   "category": "tipwood",
+   "city": "Madurai",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/Wood-Mdu-Front-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Mdu-collage-1.jpg"
+   ]
+  },
+  "tipwood-kerala": {
+   "slug": "tipwood-kerala",
+   "category": "tipwood",
+   "city": "Kerala",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/main-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/kerala.jpg"
+   ]
+  },
+  "tipwood-pallapatti": {
+   "slug": "tipwood-pallapatti",
+   "category": "tipwood",
+   "city": "Pallapatti",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/Wood-Pallapatti-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Pallapatti-Collage.jpg"
+   ]
+  },
+  "tipwood-thanjavur": {
+   "slug": "tipwood-thanjavur",
+   "category": "tipwood",
+   "city": "Thanjavur",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/Wood-Thanj-Front-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Thanj-Collage-1.jpg"
+   ]
+  },
+  "tipwood-madurai2": {
+   "slug": "tipwood-madurai2",
+   "category": "tipwood",
+   "city": "Madurai",
+   "n": 7,
+   "thumb": "wp-content/uploads/2023/09/Wood-Mdu-Front-2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Mdu-collage-2.jpg"
+   ]
+  },
+  "tipwood-pudukkottai": {
+   "slug": "tipwood-pudukkottai",
+   "category": "tipwood",
+   "city": "Pudukkottai",
+   "n": 8,
+   "thumb": "wp-content/uploads/2023/09/Wood-Pudhu-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Pudhu-Collage.jpg"
+   ]
+  },
+  "tipwood-tiruppur": {
+   "slug": "tipwood-tiruppur",
+   "category": "tipwood",
+   "city": "Tiruppur",
+   "n": 9,
+   "thumb": "wp-content/uploads/2023/09/Wood-Tiruppur-Front.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Wood-Tiruppur-Collage.jpg"
+   ]
+  },
+  "metal-apprajitha": {
+   "slug": "metal-apprajitha",
+   "category": "metal",
+   "city": "Madurai",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/apprajitha_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/apprajitha.jpg"
+   ]
+  },
+  "metal-b3hometheatre": {
+   "slug": "metal-b3hometheatre",
+   "category": "metal",
+   "city": "B3 Home Theatre",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/b3hometheatre_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/b3hometheatre.jpg"
+   ]
+  },
+  "metal-dindigul": {
+   "slug": "metal-dindigul",
+   "category": "metal",
+   "city": "Dindigul",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/dindigul_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/inshot_dindigul-1.jpg"
+   ]
+  },
+  "metal-perambalur": {
+   "slug": "metal-perambalur",
+   "category": "metal",
+   "city": "Perambalur",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/perambalur_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/perambalur.jpg"
+   ]
+  },
+  "metal-bawaapharmacy": {
+   "slug": "metal-bawaapharmacy",
+   "category": "metal",
+   "city": "Bawaa Pharmacy",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/bawaapharmacy_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/bawaapharmacy.jpg"
+   ]
+  },
+  "metal-dindigul1": {
+   "slug": "metal-dindigul1",
+   "category": "metal",
+   "city": "Dindigul",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/Metal-Dgl-Frt.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Metal-Dgl-Clg.jpg"
+   ]
+  },
+  "metal-madurai": {
+   "slug": "metal-madurai",
+   "category": "metal",
+   "city": "Madurai",
+   "n": 7,
+   "thumb": "wp-content/uploads/2023/09/Metal-mdu.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Metal-mdu-Collage.jpg"
+   ]
+  },
+  "metal-trichy": {
+   "slug": "metal-trichy",
+   "category": "metal",
+   "city": "Trichy",
+   "n": 8,
+   "thumb": "wp-content/uploads/2023/09/Metal-Thrichy.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Metal-Thrichy-Collage.jpg"
+   ]
+  },
+  "hpl-balaguru": {
+   "slug": "hpl-balaguru",
+   "category": "hpl",
+   "city": "Balakuruiji",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/balaguru_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/balaguru.jpg"
+   ]
+  },
+  "hpl-kulanthaivel": {
+   "slug": "hpl-kulanthaivel",
+   "category": "hpl",
+   "city": "Karaikudi",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/kulanthaivel_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/kulanthaivel.jpg"
+   ]
+  },
+  "hpl-mahathma-school": {
+   "slug": "hpl-mahathma-school",
+   "category": "hpl",
+   "city": "Madurai",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/mahathma_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/mahathma.jpg"
+   ]
+  },
+  "hpl-madurai": {
+   "slug": "hpl-madurai",
+   "category": "hpl",
+   "city": "Madurai",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/HPL-Mdu.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/HPL-Mdu-Collage.jpg"
+   ]
+  },
+  "hpl-trichy": {
+   "slug": "hpl-trichy",
+   "category": "hpl",
+   "city": "Trichy",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/HPL-Thrichy.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/HPL-Thrichy-Collage.jpg"
+   ]
+  },
+  "hpl-aranthangi": {
+   "slug": "hpl-aranthangi",
+   "category": "hpl",
+   "city": "Aranthangi",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/aranthangi_main-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/aranthangi.jpg"
+   ]
+  },
+  "canopy-apprajitha": {
+   "slug": "canopy-apprajitha",
+   "category": "canopy",
+   "city": "Madurai",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/apprajitha_main-3.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/apparajitha_madurai.jpg"
+   ]
+  },
+  "canopy-jaisingh": {
+   "slug": "canopy-jaisingh",
+   "category": "canopy",
+   "city": "Virudhunagar",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/jaisingh_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/jaisingh.jpg"
+   ]
+  },
+  "canopy-kvm": {
+   "slug": "canopy-kvm",
+   "category": "canopy",
+   "city": "Trichy",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/kvm_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/jaisingh-1.jpg"
+   ]
+  },
+  "canopy-chennai": {
+   "slug": "canopy-chennai",
+   "category": "canopy",
+   "city": "Chennai",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/oorvasi_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/oorvasi.jpg"
+   ]
+  },
+  "canopy-pkn": {
+   "slug": "canopy-pkn",
+   "category": "canopy",
+   "city": "Madurai",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/pkn_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/pkn.jpg"
+   ]
+  },
+  "canopy-ravi": {
+   "slug": "canopy-ravi",
+   "category": "canopy",
+   "city": "Tiruppur",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/ravi_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/Ravi-1.jpg"
+   ]
+  },
+  "canopy-thanjavur": {
+   "slug": "canopy-thanjavur",
+   "category": "canopy",
+   "city": "Thanjavur",
+   "n": 7,
+   "thumb": "wp-content/uploads/2023/09/thanjavur-main-1.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/thanjavur-collage.jpg"
+   ]
+  },
+  "canopy-madurai": {
+   "slug": "canopy-madurai",
+   "category": "canopy",
+   "city": "Madurai",
+   "n": 8,
+   "thumb": "wp-content/uploads/2023/09/madurai-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/madurai-collage.jpg"
+   ]
+  },
+  "balcony-inner-balcony": {
+   "slug": "balcony-inner-balcony",
+   "category": "balcony",
+   "city": "Inner balcony",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/inner_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/1-post-inner-balcony-final.jpg",
+    "wp-content/uploads/2023/09/5-post-inner-balcony-final.jpg",
+    "wp-content/uploads/2023/09/3-post-inner-balcony-final.jpg",
+    "wp-content/uploads/2023/09/stud-inner-baclony-final.jpg"
+   ]
+  },
+  "balcony-outer-balcony": {
+   "slug": "balcony-outer-balcony",
+   "category": "balcony",
+   "city": "Outer balcony",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/outer_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/1-post-outer-balcony-final.jpg",
+    "wp-content/uploads/2023/09/5-post-outer-balcny-final.jpg",
+    "wp-content/uploads/2023/09/stud-ourt-balcony-final.jpg",
+    "wp-content/uploads/2023/09/3-post-outer-balcony-final.jpg",
+    "wp-content/uploads/2023/09/profile-outer-balcony-final.jpg"
+   ]
+  },
+  "balcony-dinesh": {
+   "slug": "balcony-dinesh",
+   "category": "balcony",
+   "city": "Dindigul",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/dinesh_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/dinesh.jpg"
+   ]
+  },
+  "balcony-kamaraj": {
+   "slug": "balcony-kamaraj",
+   "category": "balcony",
+   "city": "Aranthangi",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/main-final.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/dinesh.jpg"
+   ]
+  },
+  "balcony-trichy": {
+   "slug": "balcony-trichy",
+   "category": "balcony",
+   "city": "Trichy",
+   "n": 5,
+   "thumb": "wp-content/uploads/2023/09/trichy-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/trichy-collage.jpg"
+   ]
+  },
+  "balcony-pudukkottai": {
+   "slug": "balcony-pudukkottai",
+   "category": "balcony",
+   "city": "Pudukkottai",
+   "n": 6,
+   "thumb": "wp-content/uploads/2023/09/pudu-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/pudu-collage.jpg"
+   ]
+  },
+  "elevation-apprajitha": {
+   "slug": "elevation-apprajitha",
+   "category": "elevation",
+   "city": "Madurai",
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/apprajitha_main-2.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/apparjitha-Ele.jpg"
+   ]
+  },
+  "elevation-naga": {
+   "slug": "elevation-naga",
+   "category": "elevation",
+   "city": "Dindigul",
+   "n": 2,
+   "thumb": "wp-content/uploads/2023/09/naga_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/naga-1.jpg"
+   ]
+  },
+  "elevation-dindigul": {
+   "slug": "elevation-dindigul",
+   "category": "elevation",
+   "city": "Dindigul",
+   "n": 3,
+   "thumb": "wp-content/uploads/2023/09/nagaa_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/nagaa.jpg"
+   ]
+  },
+  "elevation-madurai": {
+   "slug": "elevation-madurai",
+   "category": "elevation",
+   "city": "Madurai",
+   "n": 4,
+   "thumb": "wp-content/uploads/2023/09/mdu-main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/mdu-collage.jpg"
+   ]
+  },
+  "handrail-handrail": {
+   "slug": "handrail-handrail",
+   "category": "handrail",
+   "city": null,
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/handrail_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/1-post-handrail-final.jpg",
+    "wp-content/uploads/2023/09/plate-wooden-handrail-final.jpg",
+    "wp-content/uploads/2023/09/stud-model-handrail-final.jpg",
+    "wp-content/uploads/2023/09/3-post-handrail-final.jpg",
+    "wp-content/uploads/2023/09/ss-handrail-final.jpg"
+   ]
+  },
+  "shower-cubicle-shower-cubicle": {
+   "slug": "shower-cubicle-shower-cubicle",
+   "category": "shower-cubicle",
+   "city": null,
+   "n": 1,
+   "thumb": "wp-content/uploads/2023/09/shower_main.jpg",
+   "images": [
+    "wp-content/uploads/2023/09/shower-cubicle-final.jpg"
+   ]
+  }
+ }
+}

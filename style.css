@@ -1,0 +1,13 @@
+/*
+Theme Name: Modern Steel
+Theme URI: https://modernsteel.in
+Author: Modern Steel Innovation
+Description: Dark, motion-rich, fully responsive theme for Modern Steel Innovation (steel staircases, facades and glass). Built for Elementor drag-and-drop: ships with 20+ custom Elementor widgets, a Projects post type, a demo importer and a three.js staircase hero. Works with the free Elementor plugin.
+Version: 1.0.4
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+Text Domain: modern-steel
+Tags: elementor, custom-menu, featured-images, full-width-template, dark, portfolio
+*/
+/* All styles live in assets/css/main.css (enqueued by functions.php). */
